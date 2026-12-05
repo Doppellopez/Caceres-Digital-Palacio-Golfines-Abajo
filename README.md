@@ -11,6 +11,6 @@ Maqueta aproximada en Blender 5.2 del palacio, en la parte antigua de Cáceres.
 ## Contenido
 - `blender/golfines_abajo_v4.blend`: modelo actual.
 - `herramientas/`: scripts que lo generan. Orden: `ga01`, `ga02` (se ejecutan sin archivo); `ga05` sobre el `.blend` que crea `ga02` (reutiliza `ga04`); `ga06` genera los fotogramas del vídeo de 360°.
-- `renders/`: imágenes (y vídeo, cuando está).
+- `renders/`: imágenes y vídeo de 360° (`golfines_360.mp4`).
 - `texturas/`: generadas por código.
 - `referencias/fuentes.md`: autor y licencia de las fotos consultadas en Wikimedia Commons. Las fotos no se incluyen.
